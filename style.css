@@ -1,0 +1,117 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  height:100vh;
+  background:linear-gradient(135deg,#ff5f9e,#ff9acb);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* Floating Hearts */
+.heart{
+  position:absolute;
+  font-size:24px;
+  animation:float 8s linear infinite;
+  opacity:0.7;
+}
+
+@keyframes float{
+  from{transform:translateY(100vh);}
+  to{transform:translateY(-10vh);}
+}
+
+.h1{left:15%;animation-delay:0s;}
+.h2{left:35%;animation-delay:2s;}
+.h3{left:60%;animation-delay:4s;}
+.h4{left:80%;animation-delay:1s;}
+
+/* Player Card */
+.player{
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(12px);
+  padding:40px 30px;
+  border-radius:25px;
+  text-align:center;
+  width:90%;
+  max-width:420px;
+  box-shadow:0 10px 35px rgba(0,0,0,0.25);
+  color:white;
+  z-index:2;
+}
+
+.player h1{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.lyrics{
+  font-size:22px;
+  min-height:90px;
+  line-height:1.6;
+  margin-bottom:25px;
+  font-weight:600;
+}
+
+/* Controls */
+.controls button{
+  background:#ff2f7d;
+  border:none;
+  padding:14px 30px;
+  font-size:20px;
+  border-radius:50px;
+  color:white;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Progress Bar */
+.progress-container{
+  width:100%;
+  height:6px;
+  background:rgba(255,255,255,0.4);
+  border-radius:10px;
+  margin:20px 0;
+  cursor:pointer;
+}
+
+.progress{
+  height:100%;
+  width:0%;
+  background:white;
+  border-radius:10px;
+}
+
+/* Time */
+.time{
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  opacity:0.9;
+}
+/* Lyrics animation upgrade */
+.lyrics{
+  animation: fade 0.6s ease;
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+  transition: all 0.4s ease;
+}
+
+/* Glow on lyric change */
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 5px rgba(255,255,255,0.4);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(255,255,255,0.9);
+  }
+  100% {
+    text-shadow: 0 0 5px rgba(255,255,255,0.4);
+  }
+}
